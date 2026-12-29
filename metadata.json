@@ -1,0 +1,15 @@
+{
+  "name": "ZappWonk",
+  "symbol": "ZWONK",
+  "description": "A chaotic robot turning crypto culture into memes. Artificial intelligence. Natural stupidity.",
+  "image": "https://raw.githubusercontent.com/Castor1822/zappwonk-meta/c726d61e719a9ce28a5e3ee81587e26974a9c912/logo.png",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/Castor1822/zappwonk-meta/c726d61e719a9ce28a5e3ee81587e26974a9c912/logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
